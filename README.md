@@ -1,33 +1,46 @@
-<div align="center">
+<a href="https://my-portfolio-zalbo-gj.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
+  <img src="docs/hero-light.svg" alt="Portfolio: My earlier personal portfolio site, with a 3D scene, dark mode and a working contact form." width="100%">
+</picture></a>
 
-# Portfolio
+<p align="center">
+  <a href="https://my-portfolio-zalbo-gj.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-8b7cf6?style=for-the-badge" alt="Open live demo"></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/Quick_start-30363d?style=for-the-badge" alt="Quick start"></a>
+  <br>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
-**My earlier personal portfolio site, with a 3D scene, dark mode and a working contact form.**
+<table>
+  <tr>
+    <td width="50%" valign="top">🧱&nbsp; Hero section with intro and social links</td>
+    <td width="50%" valign="top">🎠&nbsp; Services, projects and testimonials sections (Swiper carousel)</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">🧊&nbsp; 3D elements with React Three Fiber and Drei</td>
+    <td width="50%" valign="top">🌗&nbsp; Light and dark mode toggle</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">✉️&nbsp; Contact form that sends e-mail with EmailJS and shows toast messages</td>
+    <td width="50%" valign="top">🧱&nbsp; Smooth scrolling between sections</td>
+  </tr>
+</table>
 
-<a href="https://my-portfolio-zalbo-gj.vercel.app"><img src="https://img.shields.io/badge/Live_demo-my--portfolio--zalbo--gj.vercel.app-000?style=for-the-badge&logo=vercel" alt="Live demo"></a>
+<details>
+<summary><b>🧭 How it works</b></summary>
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+```mermaid
+flowchart LR
+  V([Visitor]) --> R[React SPA]
+  R --> T[Three.js scene<br/>React Three Fiber]
+  R -->|contact form| E[EmailJS]
+```
 
-</div>
+</details>
 
-<br>
+<a id="-quick-start"></a>
 
-<p align="center"><a href="https://my-portfolio-zalbo-gj.vercel.app"><img src="docs/screenshot.jpg" alt="Portfolio home page with intro and photo" width="900"></a></p>
-
-## About
-
-A single-page portfolio with sections for services, projects, testimonials and contact. It includes a small Three.js scene built with React Three Fiber, a light and dark theme switch, and a contact form that sends e-mail through EmailJS.
-
-## Features
-
-- Hero section with intro and social links
-- Services, projects and testimonials sections (Swiper carousel)
-- 3D elements with React Three Fiber and Drei
-- Light and dark mode toggle
-- Contact form that sends e-mail with EmailJS and shows toast messages
-- Smooth scrolling between sections
-
-## Run it locally
+<details>
+<summary><b>🚀 Quick start</b></summary>
 
 ```bash
 git clone https://github.com/Zalbo-GJ/My-Portfolio.git
@@ -36,7 +49,10 @@ npm install
 npm start
 ```
 
-## Tech stack
+</details>
+
+<details>
+<summary><b>🧰 Tech stack</b></summary>
 
 | Layer | Tools |
 | --- | --- |
@@ -44,6 +60,6 @@ npm start
 | 3D | Three.js, React Three Fiber, Drei |
 | Extras | EmailJS, React Toastify, Swiper, React Scroll |
 
----
+</details>
 
-<sub>Built by <a href="https://github.com/Zalbo-GJ">Zalbo</a>.</sub>
+<p align="right"><sub>Made by <a href="https://github.com/Zalbo-GJ">Zalbo</a> · more projects on my profile</sub></p>
