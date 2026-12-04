@@ -555,7 +555,7 @@ strong {
   flex: 5;
   display: flex;
   justify-content: center;
-  align-items: end;
+  align-items: flex-end;
   height: 100%;
 }
 .canva-container {
@@ -1598,7 +1598,7 @@ textarea::-webkit-scrollbar {
     position: absolute;
     top: 12rem;
     flex-direction: column;
-    align-items: end;
+    align-items: flex-end;
     right: 0.2rem;
     width: 20%;
     height: 30vh;
@@ -1612,8 +1612,8 @@ textarea::-webkit-scrollbar {
   .intro-right {
     flex: 2;
     display: flex;
-    justify-content: end;
-    align-items: end;
+    justify-content: flex-end;
+    align-items: flex-end;
     height: auto;
   }
   .intro-right img {
@@ -2051,7 +2051,7 @@ textarea::-webkit-scrollbar {
     right: 0rem;
     /* width: 4rem; */
     height: 30vh;
-    align-items: end;
+    align-items: flex-end;
     z-index: 222;
   }
   .socials a {

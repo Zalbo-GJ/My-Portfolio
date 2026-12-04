@@ -5,11 +5,9 @@ import { FaGithubSquare } from "react-icons/fa";
 import { useTextStyle } from "../darkMode";
 import { MeshDistortMaterial, OrbitControls, Sphere } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber";
-import { TextureLoader } from "three";
 
 function Intro() {
   const textStyle = useTextStyle();
-  const texture = new TextureLoader().load(myPhoto);
   const handleScrollToContact = () => {
     const contactSection = document.getElementById("contact");
     if (contactSection) {
@@ -101,7 +99,7 @@ function Intro() {
             </>
           </Canvas>
         </div> */}
-        <img src={myPhoto} alt="My Photo" />
+        <img src={myPhoto} alt="Portrait of Zalbo" />
         {/* <div
           className="canva-container"
           style={{ right: "-10rem", bottom: "-10rem", zIndex: 11 }}
